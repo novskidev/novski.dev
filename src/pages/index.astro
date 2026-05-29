@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import bodyHtml from '../data/novian-body.html?raw';
+import '../styles/novian.css';
+
+const customizedHtml = bodyHtml
+  .replace("Hey, I'm Novian!", "Hi, I'm Novian👋")
+  .replace('Everything on this site is written by me, not AI.', '');
+---
+
+<BaseLayout
+  title="Novian Nadari's Website"
+  description="I am Novian, educator and software engineer. Welcome to my page."
+>
+  <Fragment set:html={customizedHtml} />
+  <style is:global>
+    @import url('https://api.fontshare.com/v2/css?f[]=pally@400,500,700&display=swap');
+
+    .hero-index h1 {
+      font-family: 'Pally', var(--font-family-heading);
+    }
+  </style>
+  <script>
+    const themeStorageKey = 'novian-theme';
+    const accentStorageKey = 'novian-accent-color';
+    const root = document.documentElement;
+    const accentColors = ['pink', 'blue', 'lavender', 'green', 'yellow'] as const;
+    type AccentColor = (typeof accentColors)[number];
+
+    function getInitialTheme(): 'light' | 'dark' {
+      const savedTheme = localStorage.getItem(themeStorageKey);
+      if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme;
+      return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+
+    function applyTheme(theme: 'light' | 'dark') {
+      root.classList.toggle('is-light', theme === 'light');
+      root.classList.toggle('is-dark', theme === 'dark');
+      root.style.colorScheme = theme;
+      localStorage.setItem(themeStorageKey, theme);
+      document.querySelectorAll('[data-theme-label]').forEach((label) => {
+        label.textContent = theme === 'light' ? 'Dark' : 'Light';
+      });
+    }
+
+    function getInitialAccentColor(): AccentColor {
+      const savedColor = localStorage.getItem(accentStorageKey);
+      return accentColors.includes(savedColor as AccentColor) ? (savedColor as AccentColor) : 'pink';
+    }
+
+    function applyAccentColor(color: AccentColor) {
+      root.style.setProperty('--color-primary', `var(--theme-${color})`);
+      localStorage.setItem(accentStorageKey, color);
+      document.querySelectorAll<HTMLElement>('.circle').forEach((circle) => {
+        circle.style.backgroundColor = `var(--theme-${color})`;
+      });
+    }
+
+    applyTheme(getInitialTheme());
+    applyAccentColor(getInitialAccentColor());
+
+    const themeButtons = [
+      ...[...document.querySelectorAll('button')].filter((button) =>
+        button.querySelector('svg circle[cx="12"][cy="12"][r="4"]'),
+      ),
+    ];
+
+    const accentButtons = [...document.querySelectorAll('button')].filter((button) =>
+      button.querySelector('.circle'),
+    );
+
+    [...new Set(themeButtons)].forEach((button) => {
+      button.setAttribute('type', 'button');
+      button.setAttribute('aria-label', 'Toggle dark and light mode');
+      button.addEventListener('click', () => {
+        const nextTheme = root.classList.contains('is-light') ? 'dark' : 'light';
+        applyTheme(nextTheme);
+      });
+    });
+
+    [...new Set(accentButtons)].forEach((button) => {
+      button.setAttribute('type', 'button');
+      button.setAttribute('aria-label', 'Change accent color');
+      button.addEventListener('click', () => {
+        const currentColor = (localStorage.getItem(accentStorageKey) || 'pink') as AccentColor;
+        const currentIndex = accentColors.includes(currentColor) ? accentColors.indexOf(currentColor) : 0;
+        const nextColor = accentColors[(currentIndex + 1) % accentColors.length];
+        applyAccentColor(nextColor);
+      });
+    });
+  </script>
+</BaseLayout>

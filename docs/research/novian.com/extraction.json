@@ -1,0 +1,1805 @@
+{
+  "url": "https://www.taniarascia.com/",
+  "capturedAt": "2026-05-29T12:50:06.685Z",
+  "global": {
+    "title": "Tania Rascia's Website",
+    "description": "Software engineer and open source creator. This is my digital garden.",
+    "htmlClass": "",
+    "bodyClass": "",
+    "colors": [
+      "rgb(212, 212, 216)",
+      "rgb(28, 28, 32)",
+      "rgb(212, 212, 216) rgb(212, 212, 216) rgb(50, 50, 57)",
+      "rgb(238, 238, 238)",
+      "rgb(255, 255, 255)",
+      "rgb(22, 22, 26)",
+      "rgb(50, 50, 57)",
+      "rgb(251, 251, 251)",
+      "rgb(50, 50, 57) rgb(50, 50, 57) rgb(50, 50, 57) rgb(251, 251, 251)",
+      "rgb(250, 145, 194)",
+      "rgb(212, 212, 216) rgb(50, 50, 57) rgb(212, 212, 216) rgb(212, 212, 216)",
+      "rgb(161, 161, 168)",
+      "rgb(37, 37, 43)",
+      "rgb(8, 8, 8)",
+      "rgb(232, 216, 72)",
+      "rgb(104, 56, 152)",
+      "rgb(40, 40, 40)",
+      "rgb(50, 50, 57) rgb(212, 212, 216) rgb(212, 212, 216)"
+    ],
+    "fonts": [
+      "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+      "Outfit, -apple-system, BlinkMacSystemFont, \"DM Sans\", Avenir, Helvetica, Arial, sans-serif",
+      "Arial",
+      "\"Google Sans Code\", monospace"
+    ],
+    "styles": {
+      "body": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+        "lineHeight": "25.6px",
+        "color": "rgb(212, 212, 216)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "display": "block",
+        "border": "0px none rgb(212, 212, 216)",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "transition": "all",
+        "width": "1440px",
+        "height": "2778.3px"
+      },
+      "header": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+        "lineHeight": "25.6px",
+        "color": "rgb(212, 212, 216)",
+        "backgroundColor": "rgb(28, 28, 32)",
+        "background": "rgb(28, 28, 32) none repeat scroll 0% 0% / auto padding-box border-box",
+        "padding": "0px 11.2px 0px 32px",
+        "gap": "16px",
+        "position": "fixed",
+        "zIndex": "10",
+        "transition": "all",
+        "width": "100%",
+        "height": "60px"
+      },
+      "h1": {
+        "fontSize": "48px",
+        "fontWeight": "700",
+        "fontFamily": "Outfit, -apple-system, BlinkMacSystemFont, \"DM Sans\", Avenir, Helvetica, Arial, sans-serif",
+        "lineHeight": "57.6px",
+        "color": "rgb(251, 251, 251)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "margin": "0px 0px 24px",
+        "display": "block",
+        "border": "0px none rgb(251, 251, 251)",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "transition": "all",
+        "width": "600px",
+        "height": "57.5938px"
+      },
+      "h2": {
+        "fontSize": "17.6px",
+        "fontWeight": "600",
+        "fontFamily": "Outfit, -apple-system, BlinkMacSystemFont, \"DM Sans\", Avenir, Helvetica, Arial, sans-serif",
+        "lineHeight": "22.88px",
+        "color": "rgb(251, 251, 251)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "margin": "0px 0px 12px",
+        "display": "block",
+        "border": "0px none rgb(251, 251, 251)",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "transition": "all",
+        "width": "219px",
+        "height": "22.8594px"
+      },
+      "p": {
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+        "lineHeight": "24px",
+        "color": "rgb(212, 212, 216)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "margin": "16px 0px 0px",
+        "display": "block",
+        "border": "0px none rgb(212, 212, 216)",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "transition": "all",
+        "width": "219px",
+        "height": "72px"
+      },
+      "a": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+        "lineHeight": "25.6px",
+        "color": "rgb(238, 238, 238)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "display": "flex",
+        "gap": "12px",
+        "border": "0px none rgb(238, 238, 238)",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "transition": "all",
+        "width": "auto",
+        "height": "auto"
+      }
+    },
+    "assets": {
+      "images": [
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAbNJREFUWEdjZCARSEnJ/ydRC4ryZ88eMpKinyTFIIMH3IH8QmZYQ4ib4yXY45MmLSAlADDU5uUlgMW+/hAH0x/fncIbSBiSg9aBMIe1de5C8fWWnX/B/IvHjMD0hg17yArBR4+egPXBQlDf6hyYf2yfJ96QhIfgkHPgtZvsYJ/de/ANbwhKSUHS0rNnkDQKA2ZmqijJZ82a/eC0jR6CMPW4QhJnCA5bB8LSWkiII94QDIy6gRJDuEKS6iE4aByIK+2R6kBYyMHSOnpaJDsEB70DcRWGgyYEB70DYSFFarUCKwdhuZhmaXDQOBDdh7A6mdSQg6lHDzmKQ3DIOJDcECNWH9nlILEWUKqOYgcumWdPqRtQ9Fs5bQfzlRS4UOpkkmsSmKmD1oEwh509tZYqIXjt2h2wObEJ5WA6JukgZSE4aB0I64vA0gQsBJWVZcgKybt3IX0SqoXgqAMpTYOjITgagiTm5ZGTi3GV7Og1CbHlIXrIwQIeVpPA6mSi+8WD3oG4fLR4QSeJqQ6/crJDcNA6EOZfXAOYVA0+PIahj7gSPcI6aBxIL4cQaw/Jo/zEGkwtdQBrbfJHElv02wAAAABJRU5ErkJggg==",
+          "alt": "tania.dev",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAXlJREFUWEdjZBjkgHGQu48Bw4FcXFz/B9LR3759Q3HT0HEgesh9DQ1CCUju1evA/K9brFDFfY6B+d8OOKOIcznsBfPPnz+PIn7/9n28ERQUBrEXFpLwEBxyDhzIdEhUCA5aB5qZmWF124cPH6jq5i9fvqCY9+3bNzAfZg/ONDjqQGi4Df8Q3D/VEmuaM4zeTpW0SHEIDnoHwoKJ2rkXZi7FIThkHEgoqg+5e2JNk3Y78adVqoXgoHUgvdIeLPhJrkmGjAOTFiZRpdyDGTIpeBJW88gOwUHvQKoGHwMDA3ruHf5pEOZDq8bDVA3MXcWGsL4HirlEtwfRc/GgdyClwUco7aFXrQRb1NQuB2nuwPNLsde5sPYhrjoZFjJGa1dj7YOgxwzZaXDQO5DcNIir1YLLPLJDcNA7kNhi5li9LdgvbkuWkeSnJW4upPWLyS0HB8yBJAUHljoX1lohZA7d0iCpmYNgQQ1TMDrCSiCOCQ4BE0oj9JYf9KP8AAwOCkcMzeo6AAAAAElFTkSuQmCC",
+          "alt": "Blog",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAlFJREFUWEfVmT9IQkEcx7XmJ4QRBBItbZGiLc7SVtmQ0GJbRottDRaKRlMQ5BI4SdIgLQk6iAkiRJNiW7VE5WTSoNAiZfi7fuK7ON97vhPu3fJ793535/f3ud/94Wk2MYokSd2eK5VKQQu/3w+Wd73dbptZGnrvmU7DCIwcRiDA6EkUbCwSAxuOhrnUkR6LpCJB4QTi1JZLZQguuB8E6131gs1kM2Dj5/Ghfrq9Ur32UIPxaJL/CBpGYKvVgohqVRIZlumZ6WGLjulLX6VluYwNHXYH+R2tBA0n0OEkkbJKvV4f6rfb7eDPHSfBSo1vsO6zbVk/1TlIExRW4EgJN9DJarXKhggGya6w2SVEX9/fwG5dH4HVTFB4gfQqVit4L+CEps8vU2CRXKVSgbrL5SLEso9gE0+50QgKL1AtMVzFvo056HJ/d0u6fnrArO+uycjF4+QkwtLpdEYjKLxAtVOMOUeTy19OQIxLCxawizukjiV0EIJHvC1pXsXCC1SaYvcyIaJEbna+De3cgR+wF4kq2GKhqI+g8AJZU6w252hym75TiNmzQla3boLCC6SnWG/O4X2y2WjyISi8QJxivTlHB8o9B4UVaLGQE6D1cUMg/J2t9AnB2ucw52w2mwwizozuVWwcgaUvIJAvwCeb/tnK2ueUNnhuOdgnKLpAJPKUnIRHVs4pkeO+DyJBwwikCeE3HHzPWrXox5s3t5OEJiiMQPzsppRTvPyab9TCChwgQjY8qkiSxAuabBzNX1hNJpPwAsdCSuugQ/8C0DrYONr/AqWg4EdKn+XrAAAAAElFTkSuQmCC",
+          "alt": "Notes",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAlFJREFUWEfVmLtKA0EUhg1iETD2ETtJbATFlHaxtLFSMAHB0sZOsPLSCGkkCj5BougrCNamWBMrQ6JdRDshEawk4pn9zcwwl911i9k0k90zc+afb8+cuaTG9L+hb0oZ6sRhMvZj6txZgSSsXNokOrX6JShhMBAelZ7gx9AP+VcRTJbAp3abRuJ5D1RixMAHe1Ccsh/ZvwzNStAlgcKnDUsmKEFdvUH/k0ydbkeIeZ5gMgViZP8lhPaZqUmlq8gEEyOQi41YYBYKS+RHBhA6BhXo3RKIvPV1dxSLMDhJFw/or0wyNEFnBWIN7jevBXKZxXXhedC6MZLV1Z/4YCuUTBJAsKJo82DiBILE7doyjfzq+Z3Kau1ESdBWP3aCtg5llbb6EQSO+0vdBvVVq7PY6zfZfhAdbs/PClpsBHX1RwKP/dm8QKXnPfr+vyn8uBhMuEBbErw/rAaKTZAb5cOYCDogEBLMn9omVGcPSw5+FDtq9wRqjpfhhO6W9wV4F+dbSpjpIou5fI5lg073RZi1cqNfgokRqPvsNIB8Li+NOFo0jsiJZw+dN56gmwKzjSERWjkrkUDuJsGPFUYu7p+879MSdF4glEPo9E6BXmFfhthDPZzKdIepoHZ532eKQbI5L5AbAcVktsGyT6Y8589eNutwN4ObB/lQFdZuI6m9m3FZIGBK+e8vb5EdpzEFAWpns9vuBXU5j49VtwRWeiwf7s2ob4UrPRaTMdiNN7VcP+KO2lmBEIZve/oqZqS3FnuurLISdrxH7bB2tJP9yPkw5brAHy6QY3VmdklZAAAAAElFTkSuQmCC",
+          "alt": "Projects",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/floppylogo-0c07fbe46fbceda7efdfb169dd4ef14a.png",
+          "alt": "About Me",
+          "width": 960,
+          "height": 960,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAbNJREFUWEdjZCARSEnJ/ydRC4ryZ88eMpKinyTFIIMH3IH8QmZYQ4ib4yXY45MmLSAlADDU5uUlgMW+/hAH0x/fncIbSBiSg9aBMIe1de5C8fWWnX/B/IvHjMD0hg17yArBR4+egPXBQlDf6hyYf2yfJ96QhIfgkHPgtZvsYJ/de/ANbwhKSUHS0rNnkDQKA2ZmqijJZ82a/eC0jR6CMPW4QhJnCA5bB8LSWkiII94QDIy6gRJDuEKS6iE4aByIK+2R6kBYyMHSOnpaJDsEB70DcRWGgyYEB70DYSFFarUCKwdhuZhmaXDQOBDdh7A6mdSQg6lHDzmKQ3DIOJDcECNWH9nlILEWUKqOYgcumWdPqRtQ9Fs5bQfzlRS4UOpkkmsSmKmD1oEwh509tZYqIXjt2h2wObEJ5WA6JukgZSE4aB0I64vA0gQsBJWVZcgKybt3IX0SqoXgqAMpTYOjITgagiTm5ZGTi3GV7Og1CbHlIXrIwQIeVpPA6mSi+8WD3oG4fLR4QSeJqQ6/crJDcNA6EOZfXAOYVA0+PIahj7gSPcI6aBxIL4cQaw/Jo/zEGkwtdQBrbfJHElv02wAAAABJRU5ErkJggg==",
+          "alt": "tania.dev",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAXlJREFUWEdjZBjkgHGQu48Bw4FcXFz/B9LR3759Q3HT0HEgesh9DQ1CCUju1evA/K9brFDFfY6B+d8OOKOIcznsBfPPnz+PIn7/9n28ERQUBrEXFpLwEBxyDhzIdEhUCA5aB5qZmWF124cPH6jq5i9fvqCY9+3bNzAfZg/ONDjqQGi4Df8Q3D/VEmuaM4zeTpW0SHEIDnoHwoKJ2rkXZi7FIThkHEgoqg+5e2JNk3Y78adVqoXgoHUgvdIeLPhJrkmGjAOTFiZRpdyDGTIpeBJW88gOwUHvQKoGHwMDA3ruHf5pEOZDq8bDVA3MXcWGsL4HirlEtwfRc/GgdyClwUco7aFXrQRb1NQuB2nuwPNLsde5sPYhrjoZFjJGa1dj7YOgxwzZaXDQO5DcNIir1YLLPLJDcNA7kNhi5li9LdgvbkuWkeSnJW4upPWLyS0HB8yBJAUHljoX1lohZA7d0iCpmYNgQQ1TMDrCSiCOCQ4BE0oj9JYf9KP8AAwOCkcMzeo6AAAAAElFTkSuQmCC",
+          "alt": "Blog",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAlFJREFUWEfVmT9IQkEcx7XmJ4QRBBItbZGiLc7SVtmQ0GJbRottDRaKRlMQ5BI4SdIgLQk6iAkiRJNiW7VE5WTSoNAiZfi7fuK7ON97vhPu3fJ793535/f3ud/94Wk2MYokSd2eK5VKQQu/3w+Wd73dbptZGnrvmU7DCIwcRiDA6EkUbCwSAxuOhrnUkR6LpCJB4QTi1JZLZQguuB8E6131gs1kM2Dj5/Ghfrq9Ur32UIPxaJL/CBpGYKvVgohqVRIZlumZ6WGLjulLX6VluYwNHXYH+R2tBA0n0OEkkbJKvV4f6rfb7eDPHSfBSo1vsO6zbVk/1TlIExRW4EgJN9DJarXKhggGya6w2SVEX9/fwG5dH4HVTFB4gfQqVit4L+CEps8vU2CRXKVSgbrL5SLEso9gE0+50QgKL1AtMVzFvo056HJ/d0u6fnrArO+uycjF4+QkwtLpdEYjKLxAtVOMOUeTy19OQIxLCxawizukjiV0EIJHvC1pXsXCC1SaYvcyIaJEbna+De3cgR+wF4kq2GKhqI+g8AJZU6w252hym75TiNmzQla3boLCC6SnWG/O4X2y2WjyISi8QJxivTlHB8o9B4UVaLGQE6D1cUMg/J2t9AnB2ucw52w2mwwizozuVWwcgaUvIJAvwCeb/tnK2ueUNnhuOdgnKLpAJPKUnIRHVs4pkeO+DyJBwwikCeE3HHzPWrXox5s3t5OEJiiMQPzsppRTvPyab9TCChwgQjY8qkiSxAuabBzNX1hNJpPwAsdCSuugQ/8C0DrYONr/AqWg4EdKn+XrAAAAAElFTkSuQmCC",
+          "alt": "Notes",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAlFJREFUWEfVmLtKA0EUhg1iETD2ETtJbATFlHaxtLFSMAHB0sZOsPLSCGkkCj5BougrCNamWBMrQ6JdRDshEawk4pn9zcwwl911i9k0k90zc+afb8+cuaTG9L+hb0oZ6sRhMvZj6txZgSSsXNokOrX6JShhMBAelZ7gx9AP+VcRTJbAp3abRuJ5D1RixMAHe1Ccsh/ZvwzNStAlgcKnDUsmKEFdvUH/k0ydbkeIeZ5gMgViZP8lhPaZqUmlq8gEEyOQi41YYBYKS+RHBhA6BhXo3RKIvPV1dxSLMDhJFw/or0wyNEFnBWIN7jevBXKZxXXhedC6MZLV1Z/4YCuUTBJAsKJo82DiBILE7doyjfzq+Z3Kau1ESdBWP3aCtg5llbb6EQSO+0vdBvVVq7PY6zfZfhAdbs/PClpsBHX1RwKP/dm8QKXnPfr+vyn8uBhMuEBbErw/rAaKTZAb5cOYCDogEBLMn9omVGcPSw5+FDtq9wRqjpfhhO6W9wV4F+dbSpjpIou5fI5lg073RZi1cqNfgokRqPvsNIB8Li+NOFo0jsiJZw+dN56gmwKzjSERWjkrkUDuJsGPFUYu7p+879MSdF4glEPo9E6BXmFfhthDPZzKdIepoHZ532eKQbI5L5AbAcVktsGyT6Y8589eNutwN4ObB/lQFdZuI6m9m3FZIGBK+e8vb5EdpzEFAWpns9vuBXU5j49VtwRWeiwf7s2ob4UrPRaTMdiNN7VcP+KO2lmBEIZve/oqZqS3FnuurLISdrxH7bB2tJP9yPkw5brAHy6QY3VmdklZAAAAAElFTkSuQmCC",
+          "alt": "Projects",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/floppylogo-0c07fbe46fbceda7efdfb169dd4ef14a.png",
+          "alt": "About Me",
+          "width": 960,
+          "height": 960,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/ram.png",
+          "alt": "RAM Ram",
+          "width": 1260,
+          "height": 1028,
+          "loading": "auto",
+          "parentClasses": "hero-image-container"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAXlJREFUWEdjZBjkgHGQu48Bw4FcXFz/B9LR3759Q3HT0HEgesh9DQ1CCUju1evA/K9brFDFfY6B+d8OOKOIcznsBfPPnz+PIn7/9n28ERQUBrEXFpLwEBxyDhzIdEhUCA5aB5qZmWF124cPH6jq5i9fvqCY9+3bNzAfZg/ONDjqQGi4Df8Q3D/VEmuaM4zeTpW0SHEIDnoHwoKJ2rkXZi7FIThkHEgoqg+5e2JNk3Y78adVqoXgoHUgvdIeLPhJrkmGjAOTFiZRpdyDGTIpeBJW88gOwUHvQKoGHwMDA3ruHf5pEOZDq8bDVA3MXcWGsL4HirlEtwfRc/GgdyClwUco7aFXrQRb1NQuB2nuwPNLsde5sPYhrjoZFjJGa1dj7YOgxwzZaXDQO5DcNIir1YLLPLJDcNA7kNhi5li9LdgvbkuWkeSnJW4upPWLyS0HB8yBJAUHljoX1lohZA7d0iCpmYNgQQ1TMDrCSiCOCQ4BE0oj9JYf9KP8AAwOCkcMzeo6AAAAAElFTkSuQmCC",
+          "alt": "Icon",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAlFJREFUWEfVmT9IQkEcx7XmJ4QRBBItbZGiLc7SVtmQ0GJbRottDRaKRlMQ5BI4SdIgLQk6iAkiRJNiW7VE5WTSoNAiZfi7fuK7ON97vhPu3fJ793535/f3ud/94Wk2MYokSd2eK5VKQQu/3w+Wd73dbptZGnrvmU7DCIwcRiDA6EkUbCwSAxuOhrnUkR6LpCJB4QTi1JZLZQguuB8E6131gs1kM2Dj5/Ghfrq9Ur32UIPxaJL/CBpGYKvVgohqVRIZlumZ6WGLjulLX6VluYwNHXYH+R2tBA0n0OEkkbJKvV4f6rfb7eDPHSfBSo1vsO6zbVk/1TlIExRW4EgJN9DJarXKhggGya6w2SVEX9/fwG5dH4HVTFB4gfQqVit4L+CEps8vU2CRXKVSgbrL5SLEso9gE0+50QgKL1AtMVzFvo056HJ/d0u6fnrArO+uycjF4+QkwtLpdEYjKLxAtVOMOUeTy19OQIxLCxawizukjiV0EIJHvC1pXsXCC1SaYvcyIaJEbna+De3cgR+wF4kq2GKhqI+g8AJZU6w252hym75TiNmzQla3boLCC6SnWG/O4X2y2WjyISi8QJxivTlHB8o9B4UVaLGQE6D1cUMg/J2t9AnB2ucw52w2mwwizozuVWwcgaUvIJAvwCeb/tnK2ueUNnhuOdgnKLpAJPKUnIRHVs4pkeO+DyJBwwikCeE3HHzPWrXox5s3t5OEJiiMQPzsppRTvPyab9TCChwgQjY8qkiSxAuabBzNX1hNJpPwAsdCSuugQ/8C0DrYONr/AqWg4EdKn+XrAAAAAElFTkSuQmCC",
+          "alt": "Icon",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/d6b2adaef93726b3d9da8e040810adb8/b886c/graphql.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/d695fe69198cc4558284e9aec1a4892c/b886c/react.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/3d82542566cff8eb4fafcda2d200a1b5/b886c/webpack.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/cb2cc11b687087cef1e94800d3e211b2/b886c/js.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/987371fab3463c3496c5a6447b32553f/b886c/redux.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/cb5559b72715b61014d79b2e4b990402/b886c/apple.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/2260b97f40967d9ee6392e12239375b1/b886c/css-new.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/cf23526f451784ff137f161b8fe18d5a/b886c/vue.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/07f5a193c5a1357203c0389b1002fb71/b886c/floppylogo.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/d695fe69198cc4558284e9aec1a4892c/b886c/react.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/aba3e73970a3fc923209ab21b7738b2a/b886c/writing.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "https://www.taniarascia.com/static/fc5baca5976a4d970ad8480236797271/b886c/terminal.webp",
+          "alt": "Thumbnail",
+          "width": 40,
+          "height": 40,
+          "loading": "lazy",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAlFJREFUWEfVmLtKA0EUhg1iETD2ETtJbATFlHaxtLFSMAHB0sZOsPLSCGkkCj5BougrCNamWBMrQ6JdRDshEawk4pn9zcwwl911i9k0k90zc+afb8+cuaTG9L+hb0oZ6sRhMvZj6txZgSSsXNokOrX6JShhMBAelZ7gx9AP+VcRTJbAp3abRuJ5D1RixMAHe1Ccsh/ZvwzNStAlgcKnDUsmKEFdvUH/k0ydbkeIeZ5gMgViZP8lhPaZqUmlq8gEEyOQi41YYBYKS+RHBhA6BhXo3RKIvPV1dxSLMDhJFw/or0wyNEFnBWIN7jevBXKZxXXhedC6MZLV1Z/4YCuUTBJAsKJo82DiBILE7doyjfzq+Z3Kau1ESdBWP3aCtg5llbb6EQSO+0vdBvVVq7PY6zfZfhAdbs/PClpsBHX1RwKP/dm8QKXnPfr+vyn8uBhMuEBbErw/rAaKTZAb5cOYCDogEBLMn9omVGcPSw5+FDtq9wRqjpfhhO6W9wV4F+dbSpjpIou5fI5lg073RZi1cqNfgokRqPvsNIB8Li+NOFo0jsiJZw+dN56gmwKzjSERWjkrkUDuJsGPFUYu7p+879MSdF4glEPo9E6BXmFfhthDPZzKdIepoHZ532eKQbI5L5AbAcVktsGyT6Y8589eNutwN4ObB/lQFdZuI6m9m3FZIGBK+e8vb5EdpzEFAWpns9vuBXU5j49VtwRWeiwf7s2ob4UrPRaTMdiNN7VcP+KO2lmBEIZve/oqZqS3FnuurLISdrxH7bB2tJP9yPkw5brAHy6QY3VmdklZAAAAAElFTkSuQmCC",
+          "alt": "Icon",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": ""
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAHT0lEQVRYw5VXeVBVVRhnGf9rphn+lslMWl0faGVTWf3RlNU042QuaG4PUUnUXBttjHQ0dVx4CPeB4oY64ZKkuUdiYOGG5YomyqZgbKL44L13v9P3O/ecywWB7M18c+6795zv+53ft5zvhIQ4fnEubxtxu4xwN56jDX72PsX/h8a5jFUs+SzVPCfIYvJzDc8p5GcPy7C4aG+Em9dIHdHe8PZ6O/xpQ6wMk8Lc0qg03J0VLuPnMh4FZPLAdBE/qK3gXVyM9Z3nVvEIMFE8asNh0K2BdWDclnALuYHnWaysXhtlMSf2S/OPfSnFHN1rHY3suVbKKH4e+6LHnNA3NTA5xhuUYCwgPh6TLONg1BtubUpurN3OtXELcQSPR3mi3BUrlEZZaOa7m2nN1AO0c0U+/WScEfu9Z+mHVQWUMuMQzXl/mxjXez2NecFj8no/gxFSR7T3NEsPtxOEZsKi3Gg1Hu2NZCnGQhjmHcOwWD5+H53aX0z3a5pEux/psamxWRT9eos8DIbZABiT3eOHLukWl7evBqHt2j5XforQxuMHprd88XKKmDFkkyjIuUZOgy2+AN29VU9XT1fQlcIKUfl3Lfma/E4w4mJBGS38dKdgNqDLzywDRDXr7+l2xESIFRi2z49q49j14uHZdK/8vr3DkovVwW1LT5pff7KDmF6a1D9NsBCvo3kfZonMb3LFtTOVpIE8etBCnsRDFPt8suD5fhUXRWy8m9pwqJP6WZp27BzGH9T7pKLmJn8ga+nJZv5ujo5KFuP7pGrf6mATE/qkSkPsMpGx4LhgV8m1pkmU+tURGvfKehsEG14psyzaCNcx0F1GOwcNfJ749iZRXdogFTT809ScNHK3jyNdGmOfyt1r49i9lBj5TQYtQC74aLsov14jdTxs8FHikE00EWzFSABcO7z9rCCUuzeWqVTzczqJk3uv6J23fDtiVxN2NuXVDGlM7ZyUCKdoVjB3DOuZ+0GWuH35nkibfQRBqecHLBaMrWABOYkKV4bcZerNpWP2EpkWe1u/y3uInUMhzyHHjkVXIl0JNjlGMB/0a+DQ47YANLJEhsjyau3e5IilvN2XpfXr5++08LdgO6P/abw9GxqMNi5HsIDvLsMNAKswERVu1ntbSAfPXk+h+fkza8SU1zKctIv/C6DD/y4joFjIBoB8CaA/Bx8HStXteruorJ32MyGgEHjtFXZpNKaTOW2ZAIAKAKhWNBGnF80fup2qyxqsgtMcoNVTDojYqGRChHcGQlU663mAIVMR/n9M+P2kAcoN1hpCCgY1xZiA6HWAEAxCcO0XignRFRP4hoBF9UQqJw5xCP/H+4Q3NrYJaAAwESQ4RJaP+5EQB4h8zuM2IMBEVyCQRSi7qbOPiMa6R4JLtcB6W0obUA/EwczzAoeaOjEJLqiB0pHPrqUDG86ZVwsrJD3ICGZCPCkTeMdHtNi2JE909TuW9SeNem6djCusA4BCiZ7P85SZhwPw/bnjN7EjHKuEivakIHACYv6Ghb8IY+5R4Z13TI4bF+UKLutSx5akEwhsHVNVAOBBdKKZ4MoV4AMkiInnc0swSdZ3JxP+TkDoESDgCsQSzpThkavFktg9cq0ZNMXiz7Lh7qCsDS4jBwCGSR/GeE2c3xfzS5v16XfhxC2hQTwJE3pU3RNqiARReOiGUMWN1Ompy3ECAESACuUGdDaPeG7QbxFBF/JuE0d2hyA6C0x5pA+ygnLFxByciHJN5qJc6KF4KwB9DKCXPow8qlAExvdeH7jyR3mjMiJX/vVbqQ1ifgdMxDpAIMXAGur/9LcyxZ2SOjn3RtFdnftq9949+jCCRKGBhF9w1rPPG5mBB9LnLUELRH4pTeWyDGMLPt7RIRMAGa/S8cs3M6n43B0dN5Q0YhexO5B+VlV1GYOtjqi1IUlS3RAaULE6fv89HOUOJujSqTIx7fUNAEHtmeCyLUb0WCNz/PsJ+6jyZp1u0YgzgWRrpvpDtpWhGpKwkNY22QhD96r858cCBlEV8AcbdPRD2eXfywkgkErMBKHA4D3aL9QA9BL4SWDcO6bNUcYHpgeU8RLe+dOqEQq1jauxBwJSgwAT3OvVcvMJNvy6mHCMCHaHLF7Os8PZlF47W0lo67Rx+57gMlzKuOyMQ9z2Ncy+NPTVBxSaU8QEB1Rz8vSDtZcKyhp8D1uQpoHy4poA6gMMAEQVM4E8B0Pp848RHzpYR462HJeUd1Qzqu4fKggd1ycJgj/05HdFupnAbQetGisM8OWjifv++4c3F9Vxx1uLPg8Rz++xYwSxrKDIdTvgLNpdtnF1E4MtdTsyHBdSm4lunJ4r0QnbxYWBcKUzAYavZCgy6HJpstXMEiocDMe3Xs2sgGOfKxvSeMKAna3GW++HrUzomFA09WMgW93o4VRToS6npK9e8ni1mLIMRxs+FuT5YL1T3LT1/fMx404QDglFimogPEayuFmyWSoc/R3FqasXSw5LAksvbYhHbCbUoaeNzX8BUOIUicmb/GMAAAAASUVORK5CYII=",
+          "alt": "Gatsby",
+          "width": 32,
+          "height": 32,
+          "loading": "auto",
+          "parentClasses": "button small"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAlFJREFUWEfVmLtKA0EUhg1iETD2ETtJbATFlHaxtLFSMAHB0sZOsPLSCGkkCj5BougrCNamWBMrQ6JdRDshEawk4pn9zcwwl911i9k0k90zc+afb8+cuaTG9L+hb0oZ6sRhMvZj6txZgSSsXNokOrX6JShhMBAelZ7gx9AP+VcRTJbAp3abRuJ5D1RixMAHe1Ccsh/ZvwzNStAlgcKnDUsmKEFdvUH/k0ydbkeIeZ5gMgViZP8lhPaZqUmlq8gEEyOQi41YYBYKS+RHBhA6BhXo3RKIvPV1dxSLMDhJFw/or0wyNEFnBWIN7jevBXKZxXXhedC6MZLV1Z/4YCuUTBJAsKJo82DiBILE7doyjfzq+Z3Kau1ESdBWP3aCtg5llbb6EQSO+0vdBvVVq7PY6zfZfhAdbs/PClpsBHX1RwKP/dm8QKXnPfr+vyn8uBhMuEBbErw/rAaKTZAb5cOYCDogEBLMn9omVGcPSw5+FDtq9wRqjpfhhO6W9wV4F+dbSpjpIou5fI5lg073RZi1cqNfgokRqPvsNIB8Li+NOFo0jsiJZw+dN56gmwKzjSERWjkrkUDuJsGPFUYu7p+879MSdF4glEPo9E6BXmFfhthDPZzKdIepoHZ532eKQbI5L5AbAcVktsGyT6Y8589eNutwN4ObB/lQFdZuI6m9m3FZIGBK+e8vb5EdpzEFAWpns9vuBXU5j49VtwRWeiwf7s2ob4UrPRaTMdiNN7VcP+KO2lmBEIZve/oqZqS3FnuurLISdrxH7bB2tJP9yPkw5brAHy6QY3VmdklZAAAAAElFTkSuQmCC",
+          "alt": "GitHub",
+          "width": 40,
+          "height": 40,
+          "loading": "auto",
+          "parentClasses": "button small"
+        },
+        {
+          "src": "https://www.taniarascia.com/static/netlify-33bca343cbbd80d8da58eae4d7adc926.png",
+          "alt": "Netlify",
+          "width": 150,
+          "height": 150,
+          "loading": "auto",
+          "parentClasses": "button small"
+        }
+      ],
+      "backgroundImages": [],
+      "videos": [],
+      "favicons": [
+        {
+          "rel": "shortcut icon",
+          "href": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAbNJREFUWEdjZCARSEnJ/ydRC4ryZ88eMpKinyTFIIMH3IH8QmZYQ4ib4yXY45MmLSAlADDU5uUlgMW+/hAH0x/fncIbSBiSg9aBMIe1de5C8fWWnX/B/IvHjMD0hg17yArBR4+egPXBQlDf6hyYf2yfJ96QhIfgkHPgtZvsYJ/de/ANbwhKSUHS0rNnkDQKA2ZmqijJZ82a/eC0jR6CMPW4QhJnCA5bB8LSWkiII94QDIy6gRJDuEKS6iE4aByIK+2R6kBYyMHSOnpaJDsEB70DcRWGgyYEB70DYSFFarUCKwdhuZhmaXDQOBDdh7A6mdSQg6lHDzmKQ3DIOJDcECNWH9nlILEWUKqOYgcumWdPqRtQ9Fs5bQfzlRS4UOpkkmsSmKmD1oEwh509tZYqIXjt2h2wObEJ5WA6JukgZSE4aB0I64vA0gQsBJWVZcgKybt3IX0SqoXgqAMpTYOjITgagiTm5ZGTi3GV7Og1CbHlIXrIwQIeVpPA6mSi+8WD3oG4fLR4QSeJqQ6/crJDcNA6EOZfXAOYVA0+PIahj7gSPcI6aBxIL4cQaw/Jo/zEGkwtdQBrbfJHElv02wAAAABJRU5ErkJggg==",
+          "sizes": ""
+        },
+        {
+          "rel": "icon",
+          "href": "https://www.taniarascia.com/favicon-32x32.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": ""
+        },
+        {
+          "rel": "manifest",
+          "href": "https://www.taniarascia.com/manifest.webmanifest",
+          "sizes": ""
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "https://www.taniarascia.com/icons/icon-48x48.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": "48x48"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "https://www.taniarascia.com/icons/icon-72x72.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": "72x72"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "https://www.taniarascia.com/icons/icon-96x96.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": "96x96"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "https://www.taniarascia.com/icons/icon-144x144.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": "144x144"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "https://www.taniarascia.com/icons/icon-192x192.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "https://www.taniarascia.com/icons/icon-256x256.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": "256x256"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "https://www.taniarascia.com/icons/icon-384x384.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": "384x384"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "https://www.taniarascia.com/icons/icon-512x512.png?v=07f5a193c5a1357203c0389b1002fb71",
+          "sizes": "512x512"
+        }
+      ],
+      "svgs": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12h18\"></path><path d=\"M3 18h18\"></path><path d=\"M3 6h18\"></path></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2v2\"></path><path d=\"M12 20v2\"></path><path d=\"m4.93 4.93 1.41 1.41\"></path><path d=\"m17.66 17.66 1.41 1.41\"></path><path d=\"M2 12h2\"></path><path d=\"M20 12h2\"></path><path d=\"m6.34 17.66-1.41 1.41\"></path><path d=\"m19.07 4.93-1.41 1.41\"></path></svg>",
+        "<svg role=\"img\" aria-label=\"bsky.app social icon\" class=\"social-svg\" viewBox=\"0 0 64 64\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;fill-rule:evenodd;border-radius:50%\"><g class=\"social-svg-icon\" style=\"transition:fill 170ms ease-in-out;fill:currentColor\"><path d=\"M0,0H64V64H0ZM0 0v64h64V0Zm45.498 17.766a2.84 2.84 0 0 1 1.354.312c.578.296.932.915 1.103 1.92.085.513.046 2.326-.086 3.666-.013.125-.038.494-.064.822-.02.322-.054.696-.067.82-.013.125-.039.434-.058.69-.027.25-.06.585-.073.736-.02.158-.046.408-.066.559-.099.92-.118 1.07-.13 1.104-.014.02-.041.244-.067.494-.171 1.662-1.354 3.376-2.938 4.263-1.261.703-2.667 1.045-4.336 1.051-.801.007-.927.041-.447.133.94.17 2.005.518 2.86.945 2.247 1.11 3.041 2.747 2.331 4.778-.118.322-.25.636-.302.695-.053.052-.092.131-.092.164 0 .066-.617 1.025-.8 1.242-.06.072-.219.264-.35.428-.355.434-1.004 1.097-1.346 1.373-.164.131-.31.25-.33.27-.184.203-1.333.946-1.938 1.261-.808.42-1.425.591-2.135.598-.722.006-.953-.033-1.439-.256-1.386-.63-2.418-2.34-3.39-5.586-.421-1.426-.54-1.826-.598-2.082-.066-.276-.131-.218-.256.223-.381 1.38-1.117 3.344-1.623 4.363-.92 1.853-1.927 2.937-3.11 3.357-.499.178-1.45.166-2.029-.025-1.452-.486-2.899-1.623-4.357-3.443-1.426-1.774-2.116-3.292-2.037-4.475.046-.69.118-.933.447-1.426.302-.453.841-.914 1.44-1.236.426-.23 1.28-.584 1.609-.676.111-.026.375-.099.592-.158.216-.066.453-.126.525-.139.867-.17 1.255-.255 1.295-.281.026-.02-.302-.04-.723-.047-.42 0-.947-.026-1.164-.053-.453-.059-1.445-.276-1.642-.36a6 6 0 0 0-.46-.17c-1.241-.441-2.378-1.33-3.087-2.427-.316-.486-.659-1.221-.73-1.576a10 10 0 0 1-.19-1.123c-.027-.217-.054-.466-.067-.558a33 33 0 0 1-.197-1.873c-.026-.29-.053-.632-.066-.756a72 72 0 0 1-.073-.756c-.02-.29-.05-.631-.064-.756-.164-1.938-.172-3.68-.008-4.238.302-1.019.73-1.466 1.623-1.715.29-.08 1.157-.078 1.531.008 1.183.25 3.576 1.655 5.008 2.93.072.065.237.21.361.322.927.828 2.543 2.522 3.358 3.521.23.29.447.553.486.592.033.04.139.17.23.289.093.118.196.25.23.29.098.104 1.065 1.43 1.486 2.042.492.71 1.201 1.847 1.378 2.229.138.282.256.387.256.236 0-.105.836-1.485 1.434-2.365 1.866-2.76 4.257-5.488 6.353-7.262.566-.473.769-.63 1.63-1.22 1.648-1.126 2.937-1.676 4.015-1.688\"></path></g><g class=\"social-svg-mask\" style=\"transition:fill 170ms ease-in-out;fill:transparent\"><path d=\"M0 0v64h64V0Zm45.498 17.766a2.84 2.84 0 0 1 1.354.312c.578.296.932.915 1.103 1.92.085.513.046 2.326-.086 3.666-.013.125-.038.494-.064.822-.02.322-.054.696-.067.82-.013.125-.039.434-.058.69-.027.25-.06.585-.073.736-.02.158-.046.408-.066.559-.099.92-.118 1.07-.13 1.104-.014.02-.041.244-.067.494-.171 1.662-1.354 3.376-2.938 4.263-1.261.703-2.667 1.045-4.336 1.051-.801.007-.927.041-.447.133.94.17 2.005.518 2.86.945 2.247 1.11 3.041 2.747 2.331 4.778-.118.322-.25.636-.302.695-.053.052-.092.131-.092.164 0 .066-.617 1.025-.8 1.242-.06.072-.219.264-.35.428-.355.434-1.004 1.097-1.346 1.373-.164.131-.31.25-.33.27-.184.203-1.333.946-1.938 1.261-.808.42-1.425.591-2.135.598-.722.006-.953-.033-1.439-.256-1.386-.63-2.418-2.34-3.39-5.586-.421-1.426-.54-1.826-.598-2.082-.066-.276-.131-.218-.256.223-.381 1.38-1.117 3.344-1.623 4.363-.92 1.853-1.927 2.937-3.11 3.357-.499.178-1.45.166-2.029-.025-1.452-.486-2.899-1.623-4.357-3.443-1.426-1.774-2.116-3.292-2.037-4.475.046-.69.118-.933.447-1.426.302-.453.841-.914 1.44-1.236.426-.23 1.28-.584 1.609-.676.111-.026.375-.099.592-.158.216-.066.453-.126.525-.139.867-.17 1.255-.255 1.295-.281.026-.02-.302-.04-.723-.047-.42 0-.947-.026-1.164-.053-.453-.059-1.445-.276-1.642-.36a6 6 0 0 0-.46-.17c-1.241-.441-2.378-1.33-3.087-2.427-.316-.486-.659-1.221-.73-1.576a10 10 0 0 1-.19-1.123c-.027-.217-.054-.466-.067-.558a33 33 0 0 1-.197-1.873c-.026-.29-.053-.632-.066-.756a72 72 0 0 1-.073-.756c-.02-.29-.05-.631-.064-.756-.164-1.938-.172-3.68-.008-4.238.302-1.019.73-1.466 1.623-1.715.29-.08 1.157-.078 1.531.008 1.183.25 3.576 1.655 5.008 2.93.072.065.237.21.361.322.927.828 2.543 2.522 3.358 3.521.23.29.447.553.486.592.033.04.139.17.23.289.093.118.196.25.23.29.098.104 1.065 1.43 1.486 2.042.492.71 1.201 1.847 1.378 2.229.138.282.256.387.256.236 0-.105.836-1.485 1.434-2.365 1.866-2.76 4.257-5.488 6.353-7.262.566-.473.769-.63 1.63-1.22 1.648-1.126 2.937-1.676 4.015-1.688\"></path></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2v2\"></path><path d=\"M12 20v2\"></path><path d=\"m4.93 4.93 1.41 1.41\"></path><path d=\"m17.66 17.66 1.41 1.41\"></path><path d=\"M2 12h2\"></path><path d=\"M20 12h2\"></path><path d=\"m6.34 17.66-1.41 1.41\"></path><path d=\"m19.07 4.93-1.41 1.41\"></path></svg>"
+      ]
+    },
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "id": "",
+        "classes": "navbar",
+        "text": "Tania RasciaGoBlogNotesProjectsAbout MeColor",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "backgroundColor": "rgb(28, 28, 32)",
+          "background": "rgb(28, 28, 32) none repeat scroll 0% 0% / auto padding-box border-box",
+          "padding": "0px 11.2px 0px 32px",
+          "gap": "16px",
+          "position": "fixed",
+          "zIndex": "10",
+          "transition": "all",
+          "width": "100%",
+          "height": "60px"
+        },
+        "links": [
+          {
+            "text": "Tania Rascia",
+            "href": "https://www.taniarascia.com/"
+          },
+          {
+            "text": "Blog",
+            "href": "https://www.taniarascia.com/blog/"
+          },
+          {
+            "text": "Notes",
+            "href": "https://www.taniarascia.com/notes/"
+          },
+          {
+            "text": "Projects",
+            "href": "https://www.taniarascia.com/projects/"
+          },
+          {
+            "text": "About Me",
+            "href": "https://www.taniarascia.com/me/"
+          },
+          {
+            "text": "",
+            "href": "https://bsky.app/profile/tania.dev"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "id": "",
+        "classes": "hero hero-index",
+        "text": "Hey, I'm Tania!I'm a software engineer, open-source creator, and former professional chef. I've been making websites since 1998 and writing on this blog for over ten years!Everything on this site is written by me, not AI.About MeEmail Newsletter",
+        "rect": {
+          "x": 380,
+          "y": 64,
+          "width": 956,
+          "height": 292.609375,
+          "top": 64,
+          "right": 1336,
+          "bottom": 356.609375,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "margin": "32px 0px 64px",
+          "display": "block",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "292.609px"
+        },
+        "links": [
+          {
+            "text": "writing on this blog",
+            "href": "https://www.taniarascia.com/blog/"
+          },
+          {
+            "text": "About Me",
+            "href": "https://www.taniarascia.com/me/"
+          },
+          {
+            "text": "Email Newsletter",
+            "href": "https://taniarascia.substack.com/"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": "",
+        "classes": "section-index",
+        "text": "BlogGuides, references, and tutorials.March 31 Enabling Apache ECharts in React for Data VisualizationOctober 19 Creating a Keyboard Shortcut Hook in React (Deep Dive)October 9 HTML Tables with Horizontal Scroll and Sticky HeadersFebruary 15 How to Use WebSockets in a Redux ApplicationJanuary 27 Understanding the GraphQL Type System",
+        "rect": {
+          "x": 380,
+          "y": 420.609375,
+          "width": 956,
+          "height": 490.484375,
+          "top": 420.609375,
+          "right": 1336,
+          "bottom": 911.09375,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "padding": "0px 0px 32px",
+          "margin": "0px 0px 16px",
+          "display": "block",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "490.484px"
+        },
+        "links": [
+          {
+            "text": "March 31 Enabling Apache ECharts in React for Data Visualization",
+            "href": "https://www.taniarascia.com/apache-echarts-react/"
+          },
+          {
+            "text": "October 19 Creating a Keyboard Shortcut Hook in React (Deep Dive)",
+            "href": "https://www.taniarascia.com/keyboard-shortcut-hook-react/"
+          },
+          {
+            "text": "October 9 HTML Tables with Horizontal Scroll and Sticky Headers",
+            "href": "https://www.taniarascia.com/horizontal-scroll-fixed-headers-table/"
+          },
+          {
+            "text": "February 15 How to Use WebSockets in a Redux Application",
+            "href": "https://www.taniarascia.com/websockets-in-redux/"
+          },
+          {
+            "text": "January 27 Understanding the GraphQL Type System",
+            "href": "https://www.taniarascia.com/graphql-type-system/"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "tag": "header",
+        "id": "",
+        "classes": "heading",
+        "text": "BlogGuides, references, and tutorials.",
+        "rect": {
+          "x": 380,
+          "y": 420.609375,
+          "width": 956,
+          "height": 90.546875,
+          "top": 420.609375,
+          "right": 1336,
+          "bottom": 511.15625,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "margin": "0px 0px 32px",
+          "display": "block",
+          "gap": "8px",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "90.5469px"
+        },
+        "links": []
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "",
+        "classes": "section-index",
+        "text": "NotesLife, music, projects, and everything else.March 27 Year in Review: 2024 into 2025December 1 Redesign: Version 7.0: Sidebars, light-dark, and BlueskyJanuary 20 Year in Review: 2023 into 2024January 2 Year in Review: 2022 into 2023December 29 The Lore of Animorphs (an Ode)",
+        "rect": {
+          "x": 380,
+          "y": 927.09375,
+          "width": 956,
+          "height": 490.484375,
+          "top": 927.09375,
+          "right": 1336,
+          "bottom": 1417.578125,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "padding": "0px 0px 32px",
+          "margin": "0px 0px 16px",
+          "display": "block",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "490.484px"
+        },
+        "links": [
+          {
+            "text": "March 27 Year in Review: 2024 into 2025",
+            "href": "https://www.taniarascia.com/2024-into-2025/"
+          },
+          {
+            "text": "December 1 Redesign: Version 7.0: Sidebars, light-dark, and Bluesky",
+            "href": "https://www.taniarascia.com/redesign-version-7/"
+          },
+          {
+            "text": "January 20 Year in Review: 2023 into 2024",
+            "href": "https://www.taniarascia.com/2023-into-2024/"
+          },
+          {
+            "text": "January 2 Year in Review: 2022 into 2023",
+            "href": "https://www.taniarascia.com/2022-into-2023/"
+          },
+          {
+            "text": "December 29 The Lore of Animorphs (an Ode)",
+            "href": "https://www.taniarascia.com/animorphs/"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "tag": "header",
+        "id": "",
+        "classes": "heading",
+        "text": "NotesLife, music, projects, and everything else.",
+        "rect": {
+          "x": 380,
+          "y": 927.09375,
+          "width": 956,
+          "height": 90.546875,
+          "top": 927.09375,
+          "right": 1336,
+          "bottom": 1017.640625,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "margin": "0px 0px 32px",
+          "display": "block",
+          "gap": "8px",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "90.5469px"
+        },
+        "links": []
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "",
+        "classes": "section-index",
+        "text": "Deep DivesLong-form tutorials on a variety of development topics.<picture><source type=\"image/webp\" srcSet=\"/static/d6b2adaef93726b3d9da8e040810adb8/b886c/graphql.webp 40w,/static/d6b2adaef93726b3d9da8e040810adb8/964d6/graphql.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/d6b2adaef93726b3d9da8e040810adb8/6c48a/graphql.png\" srcSet=\"/static/d6b2adaef93726b3d9da8e040810adb8/6c48a/graphql.png 40w,/static/d6b2adaef93726b3d9da8e040810adb8/c6a5d/graphql.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}A",
+        "rect": {
+          "x": 380,
+          "y": 1433.578125,
+          "width": 956,
+          "height": 596.109375,
+          "top": 1433.578125,
+          "right": 1336,
+          "bottom": 2029.6875,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "padding": "0px 0px 32px",
+          "margin": "0px 0px 16px",
+          "display": "block",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "596.109px"
+        },
+        "links": [
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/d6b2adaef93726b3d9da8e040810adb8/b886c/graphql.webp 40w,/static/d6b2adaef93726b3d9da8e040810adb8/964d6/graphql.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/d6b2adaef93726b3d9da8e040810adb8/6c48a/graphql.png\" srcSet=\"/static/d6b2adaef93726b3d9da8e040810adb8/6c48a/graphql.png 40w,/static/d6b2adaef93726b3d9da8e040810adb8/c6a5d/graphql.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}An Introduction to GraphQL",
+            "href": "https://www.taniarascia.com/introduction-to-graphql/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/d695fe69198cc4558284e9aec1a4892c/b886c/react.webp 40w,/static/d695fe69198cc4558284e9aec1a4892c/964d6/react.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/d695fe69198cc4558284e9aec1a4892c/6c48a/react.png\" srcSet=\"/static/d695fe69198cc4558284e9aec1a4892c/6c48a/react.png 40w,/static/d695fe69198cc4558284e9aec1a4892c/c6a5d/react.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}How to Structure and Organize a React Application",
+            "href": "https://www.taniarascia.com/react-architecture-directory-structure/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/3d82542566cff8eb4fafcda2d200a1b5/b886c/webpack.webp 40w,/static/3d82542566cff8eb4fafcda2d200a1b5/964d6/webpack.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/3d82542566cff8eb4fafcda2d200a1b5/6c48a/webpack.png\" srcSet=\"/static/3d82542566cff8eb4fafcda2d200a1b5/6c48a/webpack.png 40w,/static/3d82542566cff8eb4fafcda2d200a1b5/c6a5d/webpack.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}How to Set Up webpack 5 From Scratch",
+            "href": "https://www.taniarascia.com/how-to-use-webpack/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/cb2cc11b687087cef1e94800d3e211b2/b886c/js.webp 40w,/static/cb2cc11b687087cef1e94800d3e211b2/964d6/js.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/cb2cc11b687087cef1e94800d3e211b2/6c48a/js.png\" srcSet=\"/static/cb2cc11b687087cef1e94800d3e211b2/6c48a/js.png 40w,/static/cb2cc11b687087cef1e94800d3e211b2/c6a5d/js.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}The Event Loop, Callbacks, Promises, and Async/Await in JavaScript",
+            "href": "https://www.taniarascia.com/asynchronous-javascript-event-loop-callbacks-promises-async-await/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/987371fab3463c3496c5a6447b32553f/b886c/redux.webp 40w,/static/987371fab3463c3496c5a6447b32553f/964d6/redux.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/987371fab3463c3496c5a6447b32553f/6c48a/redux.png\" srcSet=\"/static/987371fab3463c3496c5a6447b32553f/6c48a/redux.png 40w,/static/987371fab3463c3496c5a6447b32553f/c6a5d/redux.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}How to Use Redux and React",
+            "href": "https://www.taniarascia.com/redux-react-guide/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/cb5559b72715b61014d79b2e4b990402/b886c/apple.webp 40w,/static/cb5559b72715b61014d79b2e4b990402/964d6/apple.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/cb5559b72715b61014d79b2e4b990402/6c48a/apple.png\" srcSet=\"/static/cb5559b72715b61014d79b2e4b990402/6c48a/apple.png 40w,/static/cb5559b72715b61014d79b2e4b990402/c6a5d/apple.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}How to Set up a Mac for Development",
+            "href": "https://www.taniarascia.com/setting-up-a-brand-new-mac-for-development/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/2260b97f40967d9ee6392e12239375b1/b886c/css-new.webp 40w,/static/2260b97f40967d9ee6392e12239375b1/964d6/css-new.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/2260b97f40967d9ee6392e12239375b1/6c48a/css-new.png\" srcSet=\"/static/2260b97f40967d9ee6392e12239375b1/6c48a/css-new.png 40w,/static/2260b97f40967d9ee6392e12239375b1/c6a5d/css-new.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}A Complete Guide to CSS Concepts and Fundamentals",
+            "href": "https://www.taniarascia.com/overview-of-css-concepts/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/cf23526f451784ff137f161b8fe18d5a/b886c/vue.webp 40w,/static/cf23526f451784ff137f161b8fe18d5a/964d6/vue.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/cf23526f451784ff137f161b8fe18d5a/6c48a/vue.png\" srcSet=\"/static/cf23526f451784ff137f161b8fe18d5a/6c48a/vue.png 40w,/static/cf23526f451784ff137f161b8fe18d5a/c6a5d/vue.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}How to Use Vue, the JavaScript Framework",
+            "href": "https://www.taniarascia.com/getting-started-with-vue/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/07f5a193c5a1357203c0389b1002fb71/b886c/floppylogo.webp 40w,/static/07f5a193c5a1357203c0389b1002fb71/964d6/floppylogo.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/07f5a193c5a1357203c0389b1002fb71/6c48a/floppylogo.png\" srcSet=\"/static/07f5a193c5a1357203c0389b1002fb71/6c48a/floppylogo.png 40w,/static/07f5a193c5a1357203c0389b1002fb71/c6a5d/floppylogo.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}Everything I Know as a Software Developer Without a Degree (2019)",
+            "href": "https://www.taniarascia.com/everything-i-know-as-a-software-developer-without-a-degree/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/d695fe69198cc4558284e9aec1a4892c/b886c/react.webp 40w,/static/d695fe69198cc4558284e9aec1a4892c/964d6/react.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/d695fe69198cc4558284e9aec1a4892c/6c48a/react.png\" srcSet=\"/static/d695fe69198cc4558284e9aec1a4892c/6c48a/react.png 40w,/static/d695fe69198cc4558284e9aec1a4892c/c6a5d/react.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}How to Use React, the JavaScript Framework",
+            "href": "https://www.taniarascia.com/getting-started-with-react/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/aba3e73970a3fc923209ab21b7738b2a/b886c/writing.webp 40w,/static/aba3e73970a3fc923209ab21b7738b2a/964d6/writing.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/aba3e73970a3fc923209ab21b7738b2a/6c48a/writing.png\" srcSet=\"/static/aba3e73970a3fc923209ab21b7738b2a/6c48a/writing.png 40w,/static/aba3e73970a3fc923209ab21b7738b2a/c6a5d/writing.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}Design for Developers: Specific Steps to Improve Your Website Design",
+            "href": "https://www.taniarascia.com/design-for-developers/"
+          },
+          {
+            "text": "<picture><source type=\"image/webp\" srcSet=\"/static/fc5baca5976a4d970ad8480236797271/b886c/terminal.webp 40w,/static/fc5baca5976a4d970ad8480236797271/964d6/terminal.webp 80w\" sizes=\"40px\"/><img data-gatsby-image-ssr=\"\" data-main-image=\"\" style=\"opacity:0\" sizes=\"40px\" decoding=\"async\" loading=\"lazy\" src=\"/static/fc5baca5976a4d970ad8480236797271/6c48a/terminal.png\" srcSet=\"/static/fc5baca5976a4d970ad8480236797271/6c48a/terminal.png 40w,/static/fc5baca5976a4d970ad8480236797271/c6a5d/terminal.png 80w\" alt=\"Thumbnail\"/></picture>const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src\",e.dataset.src),e.removeAttribute(\"data-src\")),e.dataset.srcset&&(e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\"));const t=e.parentNode.querySelectorAll(\"source[data-srcset]\");for(let e of t)e.setAttribute(\"srcset\",e.dataset.srcset),e.removeAttribute(\"data-srcset\");e.complete&&(e.style.opacity=1,e.parentNode.parentNode.querySelector(\"[data-placeholder-image]\").style.opacity=0)}}How to Use the Command Line in Linux and macOS",
+            "href": "https://www.taniarascia.com/how-to-use-the-command-line-for-apple-macos-and-linux/"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "tag": "header",
+        "id": "",
+        "classes": "heading",
+        "text": "Deep DivesLong-form tutorials on a variety of development topics.",
+        "rect": {
+          "x": 380,
+          "y": 1433.578125,
+          "width": 956,
+          "height": 90.546875,
+          "top": 1433.578125,
+          "right": 1336,
+          "bottom": 1524.125,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "margin": "0px 0px 32px",
+          "display": "block",
+          "gap": "8px",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "90.5469px"
+        },
+        "links": []
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "",
+        "classes": "",
+        "text": "ProjectsOpen-source projects I've worked on over the years.2022Keyboard AccordionPlay the accordion online!ArticleDemoSource2020TakeNoteOpen source notes appArticleDemoSource2019Chip8Retro game emulatorArticleDemoSource2021SokobanWeb-based SokobanArticleDemoSource2015New MoonYour new favorite themeDemoSource2019SnekA terminal-based SnakeArticleDemoSource",
+        "rect": {
+          "x": 380,
+          "y": 2045.6875,
+          "width": 956,
+          "height": 478.828125,
+          "top": 2045.6875,
+          "right": 1336,
+          "bottom": 2524.515625,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "display": "block",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "478.828px"
+        },
+        "links": [
+          {
+            "text": "Keyboard Accordion",
+            "href": "https://github.com/taniarascia/accordion"
+          },
+          {
+            "text": "Article",
+            "href": "https://www.taniarascia.com/musical-instrument-web-audio-api/"
+          },
+          {
+            "text": "Demo",
+            "href": "https://www.keyboardaccordion.com/"
+          },
+          {
+            "text": "Source",
+            "href": "https://github.com/taniarascia/accordion"
+          },
+          {
+            "text": "TakeNote",
+            "href": "https://github.com/taniarascia/takenote"
+          },
+          {
+            "text": "Article",
+            "href": "https://www.taniarascia.com/building-takenote/"
+          },
+          {
+            "text": "Demo",
+            "href": "https://takenote.dev/"
+          },
+          {
+            "text": "Source",
+            "href": "https://github.com/taniarascia/takenote"
+          },
+          {
+            "text": "Chip8",
+            "href": "https://github.com/taniarascia/chip8"
+          },
+          {
+            "text": "Article",
+            "href": "https://www.taniarascia.com/writing-an-emulator-in-javascript-chip8/"
+          },
+          {
+            "text": "Demo",
+            "href": "https://taniarascia.github.io/chip8"
+          },
+          {
+            "text": "Source",
+            "href": "https://github.com/taniarascia/chip8"
+          },
+          {
+            "text": "Sokoban",
+            "href": "https://github.com/taniarascia/sokoban"
+          },
+          {
+            "text": "Article",
+            "href": "https://www.taniarascia.com/sokoban-game/"
+          },
+          {
+            "text": "Demo",
+            "href": "https://taniarascia.github.io/sokoban"
+          },
+          {
+            "text": "Source",
+            "href": "https://github.com/taniarascia/sokoban"
+          },
+          {
+            "text": "New Moon",
+            "href": "https://github.com/taniarascia/new-moon"
+          },
+          {
+            "text": "Demo",
+            "href": "https://taniarascia.github.io/new-moon"
+          },
+          {
+            "text": "Source",
+            "href": "https://github.com/taniarascia/new-moon"
+          },
+          {
+            "text": "Snek",
+            "href": "https://github.com/taniarascia/snek"
+          },
+          {
+            "text": "Article",
+            "href": "https://www.taniarascia.com/snake-game-in-javascript/"
+          },
+          {
+            "text": "Demo",
+            "href": ""
+          },
+          {
+            "text": "Source",
+            "href": "https://github.com/taniarascia/snek"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "tag": "header",
+        "id": "",
+        "classes": "heading",
+        "text": "ProjectsOpen-source projects I've worked on over the years.",
+        "rect": {
+          "x": 380,
+          "y": 2045.6875,
+          "width": 956,
+          "height": 90.546875,
+          "top": 2045.6875,
+          "right": 1336,
+          "bottom": 2136.234375,
+          "left": 380
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "25.6px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "margin": "0px 0px 32px",
+          "display": "block",
+          "gap": "8px",
+          "border": "0px none rgb(212, 212, 216)",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "956px",
+          "height": "90.5469px"
+        },
+        "links": []
+      },
+      {
+        "index": 10,
+        "tag": "footer",
+        "id": "",
+        "classes": "footer",
+        "text": "Email signupRSS feedBlueskyBuy me a coffeeGatsbyGitHubNetlifyMade with ❤️ by Tania Rascia",
+        "rect": {
+          "x": 292,
+          "y": 2556.515625,
+          "width": 1116,
+          "height": 221.78125,
+          "top": 2556.515625,
+          "right": 1408,
+          "bottom": 2778.296875,
+          "left": 292
+        },
+        "styles": {
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, Avenir, Helvetica, Arial, sans-serif",
+          "lineHeight": "22.4px",
+          "color": "rgb(212, 212, 216)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "padding": "20px 0px",
+          "display": "block",
+          "position": "static",
+          "top": "auto",
+          "zIndex": "auto",
+          "transition": "all",
+          "width": "1116px",
+          "height": "221.781px"
+        },
+        "links": [
+          {
+            "text": "Email signup",
+            "href": "https://taniarascia.substack.com/"
+          },
+          {
+            "text": "RSS feed",
+            "href": "https://www.taniarascia.com/rss.xml"
+          },
+          {
+            "text": "Bluesky",
+            "href": "https://bsky.app/profile/tania.dev"
+          },
+          {
+            "text": "Buy me a coffee",
+            "href": "https://ko-fi.com/taniarascia"
+          },
+          {
+            "text": "Gatsby",
+            "href": "https://www.gatsbyjs.org/"
+          },
+          {
+            "text": "GitHub",
+            "href": "https://github.com/taniarascia"
+          },
+          {
+            "text": "Netlify",
+            "href": "https://www.netlify.com/"
+          }
+        ]
+      }
+    ],
+    "textContent": "Tania Rascia\nColor\nTheme\nAbout Me\n\nI'm Tania, software engineer and open-source creator. This is my digital garden. 🌱\n\nBlog\nNotes\nProjects\nAbout Me\nStay Connected\n\nEmail signup\nBluesky\nRSS feed\n\nHey, I'm Tania!\n\nI'm a software engineer, open-source creator, and former professional chef. I've been making websites since 1998 and writing on this blog for over ten years!\n\nEverything on this site is written by me, not AI.\n\nAbout Me\nEmail Newsletter\n\nBlog\nGuides, references, and tutorials.\nMarch 31\nEnabling Apache ECharts in React for Data Visualization\nOctober 19\nCreating a Keyboard Shortcut Hook in React (Deep Dive)\nOctober 9\nHTML Tables with Horizontal Scroll and Sticky Headers\nFebruary 15\nHow to Use WebSockets in a Redux Application\nJanuary 27\nUnderstanding the GraphQL Type System\nNotes\nLife, music, projects, and everything else.\nMarch 27\nYear in Review: 2024 into 2025\nDecember 1\nRedesign: Version 7.0: Sidebars, light-dark, and Bluesky\nJanuary 20\nYear in Review: 2023 into 2024\nJanuary 2\nYear in Review: 2022 into 2023\nDecember 29\nThe Lore of Animorphs (an Ode)\nDeep Dives\nLong-form tutorials on a variety of development topics.\nAn Introduction to GraphQL\nHow to Structure and Organize a React Application\nHow to Set Up webpack 5 From Scratch\nThe Event Loop, Callbacks, Promises, and Async/Await in JavaScript\nHow to Use Redux and React\nHow to Set up a Mac for Development\nA Complete Guide to CSS Concepts and Fundamentals\nHow to Use Vue, the JavaScript Framework\nEverything I Know as a Software Developer Without a Degree (2019)\nHow to Use React, the JavaScript Framework\nDesign for Developers: Specific Steps to Improve Your Website Design\nHow to Use the Command Line in Linux and macOS\nProjects\nOpen-source projects I've worked on over the years.\n2022\nKeyboard Accordion\n\nPlay the accordion online!\n\nArticle\nDemo\nSource\n2020\nTakeNote\n\nOpen source notes app\n\nArticle\nDemo\nSource\n2019\nChip8\n\nRetro game emulator\n\nArticle\nDemo\nSource\n2021\nSokoban\n\nWeb-based Sokoban\n\nArticle\nDemo\nSource\n2015\nNew Moon\n\nYour new favorite theme\n\nDemo\nSource\n2019\nSnek\n\nA terminal-based Snake\n\nArticle\nDemo\nSource\nEmail signup\nRSS feed\nBluesky\nBuy me a coffee\nGatsby\nGitHub\nNetlify\nMade with ❤️ by Tania Rascia"
+  },
+  "headerStates": [
+    {
+      "scrollY": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "styles": {
+        "position": "fixed",
+        "top": "0px",
+        "backgroundColor": "rgb(28, 28, 32)",
+        "boxShadow": "none",
+        "borderBottom": "1px solid rgb(50, 50, 57)",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all"
+      }
+    },
+    {
+      "scrollY": 120,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "styles": {
+        "position": "fixed",
+        "top": "0px",
+        "backgroundColor": "rgb(28, 28, 32)",
+        "boxShadow": "none",
+        "borderBottom": "1px solid rgb(50, 50, 57)",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all"
+      }
+    },
+    {
+      "scrollY": 600,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "styles": {
+        "position": "fixed",
+        "top": "0px",
+        "backgroundColor": "rgb(28, 28, 32)",
+        "boxShadow": "none",
+        "borderBottom": "1px solid rgb(50, 50, 57)",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all"
+      }
+    }
+  ],
+  "hoverStates": [
+    {
+      "selector": "header a",
+      "text": "Tania Rascia",
+      "before": {
+        "color": "rgb(238, 238, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "textDecoration": "none",
+        "transform": "none",
+        "transition": "all"
+      }
+    },
+    {
+      "selector": "main a",
+      "text": "writing on this blog",
+      "before": {
+        "color": "rgb(250, 145, 194)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "textDecoration": "underline",
+        "transform": "none",
+        "transition": "all"
+      }
+    },
+    {
+      "selector": "button",
+      "text": "Go",
+      "before": {
+        "color": "rgb(251, 251, 251)",
+        "backgroundColor": "rgb(22, 22, 26)",
+        "textDecoration": "none",
+        "transform": "none",
+        "transition": "0.1s"
+      }
+    }
+  ],
+  "responsive": [
+    {
+      "width": 1440,
+      "bodyWidth": 1440,
+      "headerText": "Tania RasciaGoBlogNotesProjectsAbout MeColor",
+      "sections": [
+        {
+          "index": 0,
+          "tag": "header",
+          "classes": "navbar",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "display": "none",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 1,
+          "tag": "header",
+          "classes": "hero hero-index",
+          "rect": {
+            "x": 380,
+            "y": -536,
+            "width": 956,
+            "height": 292.609375,
+            "top": -536,
+            "right": 1336,
+            "bottom": -243.390625,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 2,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 380,
+            "y": -179.390625,
+            "width": 956,
+            "height": 490.484375,
+            "top": -179.390625,
+            "right": 1336,
+            "bottom": 311.09375,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 3,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 380,
+            "y": -179.390625,
+            "width": 956,
+            "height": 90.546875,
+            "top": -179.390625,
+            "right": 1336,
+            "bottom": -88.84375,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 4,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 380,
+            "y": 327.09375,
+            "width": 956,
+            "height": 490.484375,
+            "top": 327.09375,
+            "right": 1336,
+            "bottom": 817.578125,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 5,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 380,
+            "y": 327.09375,
+            "width": 956,
+            "height": 90.546875,
+            "top": 327.09375,
+            "right": 1336,
+            "bottom": 417.640625,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 6,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 380,
+            "y": 833.578125,
+            "width": 956,
+            "height": 596.109375,
+            "top": 833.578125,
+            "right": 1336,
+            "bottom": 1429.6875,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 7,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 380,
+            "y": 833.578125,
+            "width": 956,
+            "height": 90.546875,
+            "top": 833.578125,
+            "right": 1336,
+            "bottom": 924.125,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 8,
+          "tag": "section",
+          "classes": "",
+          "rect": {
+            "x": 380,
+            "y": 1445.6875,
+            "width": 956,
+            "height": 478.828125,
+            "top": 1445.6875,
+            "right": 1336,
+            "bottom": 1924.515625,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 9,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 380,
+            "y": 1445.6875,
+            "width": 956,
+            "height": 90.546875,
+            "top": 1445.6875,
+            "right": 1336,
+            "bottom": 1536.234375,
+            "left": 380
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 10,
+          "tag": "footer",
+          "classes": "footer",
+          "rect": {
+            "x": 292,
+            "y": 1956.515625,
+            "width": 1116,
+            "height": 221.78125,
+            "top": 1956.515625,
+            "right": 1408,
+            "bottom": 2178.296875,
+            "left": 292
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "bodyWidth": 768,
+      "headerText": "Tania Rascia Color",
+      "sections": [
+        {
+          "index": 0,
+          "tag": "header",
+          "classes": "navbar",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 60,
+            "top": 0,
+            "right": 768,
+            "bottom": 60,
+            "left": 0
+          },
+          "display": "flex",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 1,
+          "tag": "header",
+          "classes": "hero hero-index",
+          "rect": {
+            "x": 32,
+            "y": -508,
+            "width": 704,
+            "height": 360.03125,
+            "top": -508,
+            "right": 736,
+            "bottom": -147.96875,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 2,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 32,
+            "y": -107.96875,
+            "width": 704,
+            "height": 494.46875,
+            "top": -107.96875,
+            "right": 736,
+            "bottom": 386.5,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 3,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 32,
+            "y": -107.96875,
+            "width": 704,
+            "height": 90.546875,
+            "top": -107.96875,
+            "right": 736,
+            "bottom": -17.421875,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 4,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 32,
+            "y": 402.5,
+            "width": 704,
+            "height": 494.46875,
+            "top": 402.5,
+            "right": 736,
+            "bottom": 896.96875,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 5,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 32,
+            "y": 402.5,
+            "width": 704,
+            "height": 90.546875,
+            "top": 402.5,
+            "right": 736,
+            "bottom": 493.046875,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 6,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 32,
+            "y": 912.96875,
+            "width": 704,
+            "height": 1058.546875,
+            "top": 912.96875,
+            "right": 736,
+            "bottom": 1971.515625,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 7,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 32,
+            "y": 912.96875,
+            "width": 704,
+            "height": 90.546875,
+            "top": 912.96875,
+            "right": 736,
+            "bottom": 1003.515625,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 8,
+          "tag": "section",
+          "classes": "",
+          "rect": {
+            "x": 32,
+            "y": 1987.515625,
+            "width": 704,
+            "height": 1120.109375,
+            "top": 1987.515625,
+            "right": 736,
+            "bottom": 3107.625,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 9,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 32,
+            "y": 1987.515625,
+            "width": 704,
+            "height": 90.546875,
+            "top": 1987.515625,
+            "right": 736,
+            "bottom": 2078.0625,
+            "left": 32
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 10,
+          "tag": "footer",
+          "classes": "footer",
+          "rect": {
+            "x": 0,
+            "y": 3139.625,
+            "width": 768,
+            "height": 218.59375,
+            "top": 3139.625,
+            "right": 768,
+            "bottom": 3358.21875,
+            "left": 0
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "bodyWidth": 390,
+      "headerText": "Tania Rascia Color",
+      "sections": [
+        {
+          "index": 0,
+          "tag": "header",
+          "classes": "navbar",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 60,
+            "top": 0,
+            "right": 390,
+            "bottom": 60,
+            "left": 0
+          },
+          "display": "flex",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 1,
+          "tag": "header",
+          "classes": "hero hero-index",
+          "rect": {
+            "x": 24,
+            "y": -516,
+            "width": 342,
+            "height": 404.796875,
+            "top": -516,
+            "right": 366,
+            "bottom": -111.203125,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 2,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 24,
+            "y": -71.203125,
+            "width": 342,
+            "height": 589.015625,
+            "top": -71.203125,
+            "right": 366,
+            "bottom": 517.8125,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 3,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 24,
+            "y": -71.203125,
+            "width": 342,
+            "height": 82.71875,
+            "top": -71.203125,
+            "right": 366,
+            "bottom": 11.515625,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 4,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 24,
+            "y": 533.8125,
+            "width": 342,
+            "height": 542.953125,
+            "top": 533.8125,
+            "right": 366,
+            "bottom": 1076.765625,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 5,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 24,
+            "y": 533.8125,
+            "width": 342,
+            "height": 113.4375,
+            "top": 533.8125,
+            "right": 366,
+            "bottom": 647.25,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 6,
+          "tag": "section",
+          "classes": "section-index",
+          "rect": {
+            "x": 24,
+            "y": 1092.765625,
+            "width": 342,
+            "height": 1157.1875,
+            "top": 1092.765625,
+            "right": 366,
+            "bottom": 2249.953125,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 7,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 24,
+            "y": 1092.765625,
+            "width": 342,
+            "height": 110.859375,
+            "top": 1092.765625,
+            "right": 366,
+            "bottom": 1203.625,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 8,
+          "tag": "section",
+          "classes": "",
+          "rect": {
+            "x": 24,
+            "y": 2265.953125,
+            "width": 342,
+            "height": 1143,
+            "top": 2265.953125,
+            "right": 366,
+            "bottom": 3408.953125,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 9,
+          "tag": "header",
+          "classes": "heading",
+          "rect": {
+            "x": 24,
+            "y": 2265.953125,
+            "width": 342,
+            "height": 113.4375,
+            "top": 2265.953125,
+            "right": 366,
+            "bottom": 2379.390625,
+            "left": 24
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        },
+        {
+          "index": 10,
+          "tag": "footer",
+          "classes": "footer",
+          "rect": {
+            "x": 0,
+            "y": 3432.953125,
+            "width": 390,
+            "height": 218.59375,
+            "top": 3432.953125,
+            "right": 390,
+            "bottom": 3651.546875,
+            "left": 0
+          },
+          "display": "block",
+          "gridTemplateColumns": "none",
+          "flexDirection": "row"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "originalDesktop": {
+    "title": "Novian Nadari's Website",
+    "bodyWidth": 1440,
+    "bodyHeight": 2778.296875,
+    "scrollHeight": 2778,
+    "headerText": "Novian NadariGoBlogNotesProjectsAbout MeColor",
+    "sectionCount": 11
+  },
+  "cloneDesktop": {
+    "title": "Novian Nadari's Website",
+    "bodyWidth": 1440,
+    "bodyHeight": 2778.296875,
+    "scrollHeight": 2778,
+    "headerText": "Novian NadariGoBlogNotesProjectsAbout MeColor",
+    "sectionCount": 11
+  },
+  "originalMobile": {
+    "title": "Novian Nadari's Website",
+    "bodyWidth": 390,
+    "bodyHeight": 4251.546875,
+    "scrollHeight": 4252,
+    "headerText": "Novian Nadari Color",
+    "sectionCount": 11
+  },
+  "cloneMobile": {
+    "title": "Novian Nadari's Website",
+    "bodyWidth": 390,
+    "bodyHeight": 4251.546875,
+    "scrollHeight": 4252,
+    "headerText": "Novian Nadari Color",
+    "sectionCount": 11
+  }
+}
